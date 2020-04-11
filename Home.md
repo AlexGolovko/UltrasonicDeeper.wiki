@@ -1,12 +1,12 @@
-# UltrasonicDeeper 
+# Ultrasonic Deeper 
 ## Idea
-Ping deep with the device and get a result in a phone in real-time.
+Ping depth with the device and get a result on the phone in real-time.
 ## Implementation
 The controller uses the ultrasonic sensor for ping depth and sends data by wifi to the phone.
-The system puts in germetic body.
-###Requirments
+### Requirments
 * Germetic body
-
+* Weight is less than seventeen grams
+* Turns on when touching the water
 ## Parts
 * Controller [ESP32-WROOM-32D](https://www.espressif.com/en/products/hardware/esp32/overview)
 * Ultrasonic sensor [JSN-SR04T-2.0] (https://www.makerguides.com/jsn-sr04t-arduino-tutorial/)
