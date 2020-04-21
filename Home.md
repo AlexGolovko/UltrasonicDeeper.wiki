@@ -3,7 +3,7 @@
 Ping depth with the device and get a result on the phone in real-time.
 ## Implementation
 The controller uses the ultrasonic sensor for ping depth and sends data by wifi to the phone.
-###Notes
+### Notes
 * link = http://192.168.4.1/
 * ssid = microsonar
 * API {
