@@ -19,6 +19,7 @@ The controller uses the ultrasonic sensor for ping depth and sends data by wifi 
    "status":"%s",
    "depth":"%s"
 }
+![schema of version 0.1](https://github.com/AlexGolovko/UltrasonicDeeper/blob/master/esp8266/Sonar_v_0_1.png)
 ### Result of testing version "Sad John" 0.1
 * Ultrasonic module works in water, tested on the depth of 1.3 m.
 * Wifi range should be tested more precisely, connection lost on the short distance.
