@@ -28,5 +28,5 @@ The controller uses the ultrasonic sensor for ping depth and sends data by wifi 
 * Find the solution of waking up the deeper when water connects with it.
 
 Flash:
-python esptool.py --port COM4 erase_flash
-python esptool.py --port COM4 --baud 460800 write_flash --flash_size=detect 0 C:\UltrasonicDeeper\esp8266\esp8266-20191220-v1.12.bin
+* python esptool.py --port COM4 erase_flash
+* python esptool.py --port COM4 --baud 460800 write_flash --flash_size=detect 0 C:\UltrasonicDeeper\esp8266\esp8266-20191220-v1.12.bin
