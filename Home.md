@@ -30,3 +30,16 @@ The controller uses the ultrasonic sensor for ping depth and sends data by wifi 
 Flash:
 * python esptool.py --port COM4 erase_flash
 * python esptool.py --port COM4 --baud 460800 write_flash --flash_size=detect 0 C:\UltrasonicDeeper\esp8266\esp8266-20191220-v1.12.bin
+
+## Use case simplified during marshal law
+* Turn on the sonar
+* Connect a phone to sonar's wifi server 
+* Open SonarApp
+> Navigate to the sonar page:
+ >>  The depth and map are shown
+###
+> Navigate to map page:
+>>  The map with saved data is shown
+* Turn off the sonar
+
+
