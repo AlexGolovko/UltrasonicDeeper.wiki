@@ -28,8 +28,8 @@ The controller uses the ultrasonic sensor for ping depth and sends data by wifi 
 * Find the solution of waking up the deeper when water connects with it.
 
 Flash:
-* python esptool.py --port COM4 erase_flash
-* python esptool.py --port COM4 --baud 460800 write_flash --flash_size=detect 0 C:\UltrasonicDeeper\esp8266\esp8266-20191220-v1.12.bin
+* python -m esptool --port COM4 erase_flash
+* python -m esptool  --chip esp32c3 --port COM4 --baud 460800 write_flash -z 0x0 esp32c3-usb-20220618-v1.19.1.bin
 
 ## Use case simplified during marshal law
 * Turn on the sonar
