@@ -42,6 +42,13 @@ Flash:
 >>  The map with saved data is shown
 * Turn off the sonar
 
+EasyEDA  
+ * for PCB prototype  
+
+Fritzing  
+ * for visual prototype  
+
+
 Notes of 0.2  
 try Seeed Studio XIAO ESP32C3 and DYP-A19 Device Ultrasonic
 
